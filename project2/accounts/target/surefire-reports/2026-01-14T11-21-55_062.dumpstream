@@ -1,0 +1,5 @@
+# Created at 2026-01-14T11:21:55.363
+Boot Manifest-JAR contains absolute paths in classpath 'D:\PKP\udemy\microservice\project2\accounts\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
